@@ -162,9 +162,9 @@ export async function publish(dryRun: string = "") {
     const dryRunFlag = isDryRun ? ["--dry-run"] : [];
     try {
         if (process.env.JSR_TOKEN) {
-            await $`bunx jsr publish --allow-dirty --verbose ${dryRunFlag} --token ${process.env.JSR_TOKEN}`;
+            await $`bunx jsr publish --allow-dirty --log-level debug ${dryRunFlag} --token ${process.env.JSR_TOKEN}`;
         } else {
-            await $`bunx jsr publish --allow-dirty --verbose ${dryRunFlag}`;
+            await $`bunx jsr publish --allow-dirty --log-level debug ${dryRunFlag}`;
         }
     } finally {
         await cleanupAfterPublish(modifications);
