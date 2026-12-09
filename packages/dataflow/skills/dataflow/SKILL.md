@@ -14,7 +14,7 @@ HTML instead of Markdown, and designed to be as small as possible.
 
 Source of truth (if available): `packages/dataflow/src`, `packages/jsx2dom/src`, docs in
 `packages/dataflow/docs/*.html`, examples in `packages/dataflow/docs/examples/*.html` in the
-`bodar/bodar.ts` monorepo. Trust source over README/CLAUDE.md prose, which has stale bits
+`bodar/bodar.ts` monorepo. Trust source over README/AGENTS.md prose, which has stale bits
 (`event()` is now `events()`, there is no root `@bodar/dataflow` export, never import `view`).
 
 ## Mental model: a spreadsheet of blocks
